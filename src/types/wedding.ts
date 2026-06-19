@@ -1,0 +1,1 @@
+export type WeddingConfig = typeof import("../lib/weddingConfig").weddingConfig;

@@ -1,0 +1,9 @@
+export { default as VideoIntro } from "./VideoIntro";
+export { default as BookOpening } from "./BookOpening";
+export { default as HomePage } from "./HomePage";
+export { default as OurStory } from "./OurStory";
+export { default as FamilyBlessings } from "./FamilyBlessings";
+export { default as WeddingTimeline } from "./WeddingTimeline";
+export { default as SouthIndianRituals } from "./SouthIndianRituals";
+export { default as OurMoments } from "./OurMoments";
+export { default as EndingPage } from "./EndingPage";
